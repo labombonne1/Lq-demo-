@@ -12,6 +12,28 @@
 .field{display:grid;gap:7px;margin:13px 0}.field label{font-size:11px;font-weight:750;color:#536078;letter-spacing:.025em}.field input,.field select,.field textarea{width:100%;border:1px solid #dce3ed;border-radius:12px;padding:13px;background:#fbfcfe;color:var(--ink);outline:none;transition:border-color .15s,box-shadow .15s}.field input:focus,.field select:focus,.field textarea:focus{border-color:#78a4f7;box-shadow:0 0 0 3px #2468ed14;background:white}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}.muted{color:var(--muted);font-size:12px;line-height:1.55}.empty{padding:25px 18px;text-align:center;color:var(--muted);background:#fff;border:1px dashed #dbe3ee;border-radius:16px}.toast{position:fixed;bottom:100px;left:50%;transform:translateX(-50%);background:#0d1c31;color:white;padding:12px 17px;border-radius:12px;z-index:9;display:none;font-size:13px;box-shadow:0 8px 24px #08162944}.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.hidden{display:none!important}.warning{background:#fff8e9;color:#765d2d;border:1px solid #f0e4c9;padding:12px;border-radius:12px;font-size:12px;line-height:1.55;margin-top:13px}
 @media(min-width:700px){.wrap{padding:28px 24px 60px}.nav{position:sticky;top:78px;bottom:auto;justify-content:center;gap:22px;border-bottom:1px solid var(--line);border-top:0;box-shadow:none;background:#f9fbfeeb}.nav button{flex:0 1 100px;font-size:12px}.nav button span{font-size:18px}.grid{grid-template-columns:repeat(4,1fr)}.head h1{font-size:31px}}
 @media(max-width:380px){.wrap{padding-left:13px;padding-right:13px}.head h1{font-size:24px}.btn{padding:11px 12px}.nav button{min-width:53px}}
+
+/* Premium refinement — surfaces, hierarchy and touch feedback */
+.card,.panel,.item{transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+.item{min-height:68px}
+.item:active{transform:scale(.995);border-color:#cbd9f2}
+.card{position:relative;overflow:hidden}
+.card:before{content:"";position:absolute;right:-25px;top:-34px;width:92px;height:92px;border-radius:50%;background:radial-gradient(circle,#eaf1ff 0,transparent 70%);pointer-events:none}
+.v{position:relative}
+.btn{min-height:44px;letter-spacing:-.01em;transition:filter .15s,transform .15s,box-shadow .15s}
+.btn:hover{filter:brightness(1.04);box-shadow:0 8px 20px #2468ed35}
+.btn.light:hover{background:#e4edff}
+.field input,.field select,.field textarea{min-height:46px}
+.field textarea{min-height:82px;resize:vertical}
+.section{display:flex;align-items:center;gap:9px}
+.section:before{content:"";width:4px;height:17px;border-radius:4px;background:linear-gradient(#4b8cff,#2468ed)}
+.empty{line-height:1.55}
+.nav button{min-height:48px}
+.nav button.active span{color:#1d5ed7}
+.warning{box-shadow:inset 3px 0 #d5b66f}
+@media(min-width:700px){.page{animation:pageIn .22s ease}.card:hover,.item:hover{transform:translateY(-2px);border-color:#d6e2f5;box-shadow:0 15px 34px rgba(18,35,62,.09)}}
+@keyframes pageIn{from{opacity:.75;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+
 </style></head><body><header class="top"><div class="brand"><img class="logo" src="./icon.svg" alt="Logo LQ Central">LQ Central</div><small>La gestion de votre atelier, au même endroit</small></header>
 <nav class="nav"><button class="active" data-page="home"><span>⌂</span>Accueil</button><button data-page="clients"><span>♙</span>Clients</button><button data-page="vehicles"><span>🚘</span>Véhicules</button><button data-page="reception"><span>☑</span>Réception</button><button data-page="planning"><span>▦</span>Planning</button><button data-page="jobs"><span>🔧</span>Travaux</button><button data-page="quotes"><span>€</span>Devis</button></nav>
 <main class="wrap">
