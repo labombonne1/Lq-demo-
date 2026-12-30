@@ -1,0 +1,13 @@
+{
+  "name": "LQ Central",
+  "short_name": "LQ Central",
+  "description": "Gestion intelligente de votre atelier",
+  "lang": "fr-FR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f6fa",
+  "theme_color": "#101827",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
